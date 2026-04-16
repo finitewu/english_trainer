@@ -1,0 +1,63 @@
+{
+  "students": [
+    {
+      "id": "stu_20260416212737",
+      "name": "小明",
+      "grade": "初一",
+      "created_at": "2026-04-16T21:27:37.396013",
+      "word_memory": {
+        "necessary": {
+          "word": "necessary",
+          "meaning": "adj. 必要的，必需的",
+          "ef": 1.8599999999999997,
+          "interval": 1,
+          "repetitions": 1,
+          "cognitive_level": 0,
+          "last_review": "2026-04-16T21:27:37.396910",
+          "review_count": 4,
+          "error_count": 2,
+          "error_patterns": [
+            "correct",
+            "多写字母",
+            "多写字母",
+            "correct"
+          ],
+          "primary_error": "多写字母",
+          "prediction_accuracy": 0.3
+        },
+        "affect": {
+          "word": "affect",
+          "meaning": "v. 影响",
+          "ef": 2.1799999999999997,
+          "interval": 1,
+          "repetitions": 0,
+          "cognitive_level": 0,
+          "last_review": "2026-04-16T21:27:37.396647",
+          "review_count": 1,
+          "error_count": 1,
+          "error_patterns": [
+            "形近词拼写混淆"
+          ],
+          "primary_error": "形近词拼写混淆",
+          "prediction_accuracy": 0.3
+        },
+        "beautiful": {
+          "word": "beautiful",
+          "meaning": "adj. 美丽的",
+          "ef": 2.1799999999999997,
+          "interval": 1,
+          "repetitions": 0,
+          "cognitive_level": 0,
+          "last_review": "2026-04-16T21:27:37.396730",
+          "review_count": 1,
+          "error_count": 1,
+          "error_patterns": [
+            "多写字母"
+          ],
+          "primary_error": "多写字母",
+          "prediction_accuracy": 0.3
+        }
+      }
+    }
+  ]
+}

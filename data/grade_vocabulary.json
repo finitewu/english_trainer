@@ -1,0 +1,89 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "last_updated": "2026-04-16",
+    "description": "各年级需要掌握的英语词汇"
+  },
+  "grades": {
+    "初一": {
+      "description": "七年级核心词汇",
+      "words": [
+        "apple", "banana", "book", "cat", "dog", "egg", "fish", "girl", "hand", "is",
+        "juice", "key", "lemon", "milk", "name", "orange", "pen", "question", "ruler", "school",
+        "teacher", "umbrella", "vegetable", "water", "yellow", "zero", "able", "base", "cake",
+        "date", "east", "face", "game", "happy", "ice", "jacket", "king", "lake",
+        "map", "night", "office", "park", "queen", "rain", "sea", "table", "unit", "very",
+        "walk", "year", "zoo", "animal", "beautiful", "chair", "desk", "eraser", "friend",
+        "green", "hello", "income", "join", "kind", "lesson", "money", "nice", "open", "people",
+        "quiet", "right", "student", "think", "use", "visit", "welcome", "young", "zone",
+        "necessary", "separate", "definitely", "government", "pronunciation", "occasion", "successful", "experience", "knowledge", "environment",
+        "affect", "effect", "accept", "except", "advice", "advise", "loose", "lose", "quite"
+      ]
+    },
+    "初二": {
+      "description": "八年级基础拓展词汇",
+      "words": [
+        "ability", "achieve", "address", "advantage", "although", "believe", "benefit", "billion", "boring", "century",
+        "comfortable", "common", "compare", "complete", "condition", "consider", "continue", "culture", "custom", "decide",
+        "develop", "difference", "direct", "direction", "discover", "disease", "distance", "divide", "double", "effort",
+        "electricity", "energy", "engineer", "enhance", "environment", "especially", "essential", "establish", "event", "examine",
+        "excellent", "exercise", "expect", "experience", "explain", "express", "extension", "failure", "familiar", "famous",
+        "necessary", "separate", "definitely", "government", "pronunciation", "occasion", "successful", "knowledge", "environment",
+        "accommodate", "acknowledgement", "acquaintance", "apparent", "argument", "beginning", "bicycle", "boundary", "brilliant", "calendar",
+        "affect", "effect", "accept", "except", "advice", "advise", "loose", "lose", "quite", "quiet"
+      ]
+    },
+    "初三": {
+      "description": "九年级中考核心词汇",
+      "words": [
+        "ability", "abroad", "achieve", "acquire", "actual", "adapt", "add", "admire", "admit", "adopt",
+        "adult", "advantage", "advertise", "affect", "afford", "agenda", "agree", "ahead", "allow", "almost",
+        "alone", "along", "aloud", "already", "also", "although", "always", "amaze", "amount", "amuse",
+        "analyze", "ancient", "announce", "anxious", "anyhow", "anyway", "apologize", "appear", "appreciate", "approach",
+        "appropriate", "approve", "approximately", "argue", "arrange", "arrest", "article", "artificial", "ashamed", "aspect",
+        "necessary", "separate", "definitely", "government", "pronunciation", "occasion", "successful", "knowledge", "environment",
+        "accommodate", "acknowledgement", "acquaintance", "apparent", "argument", "beginning", "bicycle", "boundary", "brilliant", "calendar",
+        "affect", "effect", "accept", "except", "advice", "advise", "loose", "lose", "quite", "quiet"
+      ]
+    },
+    "高一": {
+      "description": "十年级高中必修词汇",
+      "words": [
+        "abandon", "ability", "able", "aboard", "abolish", "abort", "abrupt", "absence", "absolute", "absorb",
+        "abstract", "abundant", "academic", "accelerate", "accept", "access", "accident", "accompany", "accomplish", "according",
+        "account", "accumulate", "accurate", "achieve", "acknowledge", "acquire", "adapt", "adequate", "adjust", "administer",
+        "admire", "adolescent", "adopt", "advance", "advantage", "adverse", "advertise", "advocate", "aesthetic", "affect",
+        "affiliate", "affirm", "afford", "aggregate", "aggressive", "agony", "agree", "agriculture", "algorithm", "alienate",
+        "necessary", "separate", "definitely", "government", "pronunciation", "occasion", "successful", "knowledge", "environment",
+        "accommodate", "acknowledgement", "acquaintance", "apparent", "argument", "beginning", "bicycle", "boundary", "brilliant", "calendar",
+        "affect", "effect", "accept", "except", "advice", "advise", "loose", "lose", "quite", "quiet"
+      ]
+    },
+    "高二": {
+      "description": "十一年级高中进阶词汇",
+      "words": [
+        "analyze", "ancestor", "ancient", "anecdote", "anguish", "annual", "anomaly", "anticipate", "apparent", "appendix",
+        "appetite", "applaud", "appreciate", "approach", "appropriate", "approve", "approximate", "arbitrary", "architect", "area",
+        "argument", "arise", "arithmetic", "arrange", "articulate", "artificial", "aspect", "assemble", "assess", "asset",
+        "assign", "assist", "associate", "assume", "assure", "astonish", "astronomy", "athlete", "atmosphere", "attach",
+        "attain", "attempt", "attend", "attitude", "attorney", "attract", "attribute", "auction", "audience", "authentic",
+        "necessary", "separate", "definitely", "government", "pronunciation", "occasion", "successful", "knowledge", "environment",
+        "accommodate", "acknowledgement", "acquaintance", "apparent", "argument", "beginning", "bicycle", "boundary", "brilliant", "calendar",
+        "affect", "effect", "accept", "except", "advice", "advise", "loose", "lose", "quite", "quiet"
+      ]
+    },
+    "高三": {
+      "description": "十二年级高考核心词汇+拓展",
+      "words": [
+        "authentic", "author", "authority", "auto", "automatic", "autonomous", "available", "avenue", "average", "awake",
+        "aware", "awful", "awkward", "bachelor", "bacteria", "balance", "barrier", "battery", "bearing", "behalf",
+        "behave", "belief", "beloved", "benchmark", "benefit", "bias", "bibliography", "billion", "biochemistry", "biography",
+        "biological", "bizarre", "blame", "blanket", "blast", "blend", "bless", "block", "bloom", "boast",
+        "boundary", "boycott", "breach", "breakthrough", "breed", "brief", "brilliant", "browse", "bruise", "budget",
+        "necessary", "separate", "definitely", "government", "pronunciation", "occasion", "successful", "knowledge", "environment",
+        "accommodate", "acknowledgement", "acquaintance", "apparent", "argument", "beginning", "bicycle", "boundary", "brilliant", "calendar",
+        "affect", "effect", "accept", "except", "advice", "advise", "loose", "lose", "quite", "quiet"
+      ]
+    }
+  }
+}

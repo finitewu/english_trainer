@@ -1,0 +1,209 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "last_updated": "2026-04-16",
+    "description": "全局词汇库模板"
+  },
+  "vocabularies": [
+    {
+      "word": "affect",
+      "meaning": "v. 影响",
+      "hint": "a开头是动词(action)",
+      "similar": "effect",
+      "common_error": "",
+      "category": "similar_form"
+    },
+    {
+      "word": "effect",
+      "meaning": "n. 效果",
+      "hint": "e开头是名词(end result)",
+      "similar": "affect",
+      "common_error": "",
+      "category": "similar_form"
+    },
+    {
+      "word": "accept",
+      "meaning": "v. 接受",
+      "hint": "ac-是朝向，ex-是排除",
+      "similar": "except",
+      "common_error": "",
+      "category": "similar_form"
+    },
+    {
+      "word": "except",
+      "meaning": "prep. 除了",
+      "hint": "ex-是排除，把...拿出去",
+      "similar": "accept",
+      "common_error": "",
+      "category": "similar_form"
+    },
+    {
+      "word": "advice",
+      "meaning": "n. 建议",
+      "hint": "ce结尾是名词(counsel)",
+      "similar": "advise",
+      "common_error": "",
+      "category": "similar_form"
+    },
+    {
+      "word": "advise",
+      "meaning": "v. 建议",
+      "hint": "se结尾是动词(suggest)",
+      "similar": "advice",
+      "common_error": "",
+      "category": "similar_form"
+    },
+    {
+      "word": "loose",
+      "meaning": "adj. 松的",
+      "hint": "两个o像松掉的螺丝",
+      "similar": "lose",
+      "common_error": "",
+      "category": "similar_form"
+    },
+    {
+      "word": "lose",
+      "meaning": "v. 丢失",
+      "hint": "一个o是丢了另一个",
+      "similar": "loose",
+      "common_error": "",
+      "category": "similar_form"
+    },
+    {
+      "word": "quite",
+      "meaning": "adv. 相当",
+      "hint": "te是形容词后缀，相当...",
+      "similar": "quiet",
+      "common_error": "",
+      "category": "similar_form"
+    },
+    {
+      "word": "quiet",
+      "meaning": "adj. 安静的",
+      "hint": "et像一个人安静坐着",
+      "similar": "quite",
+      "common_error": "",
+      "category": "similar_form"
+    },
+    {
+      "word": "necessary",
+      "meaning": "adj. 必要的",
+      "hint": "ne-ce-ssa-ry: 1个c, 2个s",
+      "similar": "",
+      "common_error": "neccessary",
+      "category": "high_frequency"
+    },
+    {
+      "word": "environment",
+      "meaning": "n. 环境",
+      "hint": "en-vi-ron-ment, 没有n后面的e",
+      "similar": "",
+      "common_error": "enviroment",
+      "category": "high_frequency"
+    },
+    {
+      "word": "government",
+      "meaning": "n. 政府",
+      "hint": "govern(统治) + ment",
+      "similar": "",
+      "common_error": "goverment",
+      "category": "high_frequency"
+    },
+    {
+      "word": "pronunciation",
+      "meaning": "n. 发音",
+      "hint": "pro-nun-ci-a-tion, 注意是nun不是noun",
+      "similar": "",
+      "common_error": "pronounciation",
+      "category": "high_frequency"
+    },
+    {
+      "word": "separate",
+      "meaning": "v./adj. 分开",
+      "hint": "se-par-ate, 中间是par不是per",
+      "similar": "",
+      "common_error": "seperate",
+      "category": "high_frequency"
+    },
+    {
+      "word": "definitely",
+      "meaning": "adv. 肯定地",
+      "hint": "de-fi-ni-te-ly, 不是definately",
+      "similar": "",
+      "common_error": "definately",
+      "category": "high_frequency"
+    },
+    {
+      "word": "occasion",
+      "meaning": "n. 场合",
+      "hint": "oc-ca-sion, 两个c一个s",
+      "similar": "",
+      "common_error": "occassion",
+      "category": "high_frequency"
+    },
+    {
+      "word": "successful",
+      "meaning": "adj. 成功的",
+      "hint": "suc-cess-ful, cess是词根",
+      "similar": "",
+      "common_error": "sucessful",
+      "category": "high_frequency"
+    },
+    {
+      "word": "experience",
+      "meaning": "n./v. 经验/经历",
+      "hint": "ex-per-i-ence",
+      "similar": "",
+      "common_error": "experiance",
+      "category": "high_frequency"
+    },
+    {
+      "word": "knowledge",
+      "meaning": "n. 知识",
+      "hint": "know(知道) + ledge, 知道的东西",
+      "similar": "",
+      "common_error": "knowlege",
+      "category": "high_frequency"
+    },
+    {
+      "word": "beautiful",
+      "meaning": "adj. 美丽的",
+      "hint": "beau-ti-ful, beau是法语美的意思",
+      "similar": "",
+      "common_error": "",
+      "category": "basic"
+    },
+    {
+      "word": "different",
+      "meaning": "adj. 不同的",
+      "hint": "dif-fer-ent, fer是携带",
+      "similar": "",
+      "common_error": "",
+      "category": "basic"
+    },
+    {
+      "word": "important",
+      "meaning": "adj. 重要的",
+      "hint": "im-port-ant, port是携带",
+      "similar": "",
+      "common_error": "",
+      "category": "basic"
+    },
+    {
+      "word": "interesting",
+      "meaning": "adj. 有趣的",
+      "hint": "inter-est-ing, 在中间引起兴趣",
+      "similar": "",
+      "common_error": "",
+      "category": "basic"
+    },
+    {
+      "word": "wonderful",
+      "meaning": "adj. 精彩的",
+      "hint": "wonder(惊奇) + ful",
+      "similar": "",
+      "common_error": "",
+      "category": "basic"
+    }
+  ]
+}

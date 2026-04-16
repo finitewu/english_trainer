@@ -1,0 +1,67 @@
+{
+  "student": {
+    "id": "stu_20260416014548",
+    "name": "小明",
+    "grade": "初一",
+    "created_at": "2026-04-16T01:45:48.422676",
+    "total_questions": 5,
+    "correct_count": 2
+  },
+  "history": [
+    {
+      "question_id": "gp1_001",
+      "knowledge_point": "一般现在时",
+      "student_answer": "B",
+      "correct_answer": "B",
+      "is_correct": true,
+      "timestamp": "2026-04-16T01:45:48.423308",
+      "s1_prediction": "uncertain",
+      "s2_verified": true,
+      "mc_confidence": 0.6049999999999999
+    },
+    {
+      "question_id": "gp2_001",
+      "knowledge_point": "一般过去时",
+      "student_answer": "C",
+      "correct_answer": "C",
+      "is_correct": true,
+      "timestamp": "2026-04-16T01:45:48.423546",
+      "s1_prediction": "uncertain",
+      "s2_verified": true,
+      "mc_confidence": 0.6049999999999999
+    },
+    {
+      "question_id": "nc2_001",
+      "knowledge_point": "定语从句",
+      "student_answer": "A",
+      "correct_answer": "C",
+      "is_correct": false,
+      "timestamp": "2026-04-16T01:45:48.423749",
+      "s1_prediction": "uncertain",
+      "s2_verified": false,
+      "mc_confidence": 0.325
+    },
+    {
+      "question_id": "nc2_002",
+      "knowledge_point": "定语从句",
+      "student_answer": "B",
+      "correct_answer": "A",
+      "is_correct": false,
+      "timestamp": "2026-04-16T01:45:48.423955",
+      "s1_prediction": "will_fail",
+      "s2_verified": false,
+      "mc_confidence": 0.14500000000000002
+    },
+    {
+      "question_id": "nc2_001",
+      "knowledge_point": "定语从句",
+      "student_answer": "A",
+      "correct_answer": "C",
+      "is_correct": false,
+      "timestamp": "2026-04-16T01:45:48.424175",
+      "s1_prediction": "will_fail",
+      "s2_verified": false,
+      "mc_confidence": 0.10500000000000001
+    }
+  ]
+}

@@ -1,0 +1,755 @@
+{
+  "students": [
+    {
+      "id": "stu_20260416015848",
+      "name": "小明",
+      "grade": "初一",
+      "created_at": "2026-04-16T01:58:48.587039",
+      "word_memory": {}
+    },
+    {
+      "id": "stu_20260416015906",
+      "name": "小明",
+      "grade": "初一",
+      "created_at": "2026-04-16T01:59:06.981226",
+      "word_memory": {
+        "necessary": {
+          "word": "necessary",
+          "meaning": "adj. 必要的",
+          "last_review": "2026-04-16T01:59:06.981354",
+          "review_count": 1,
+          "error_count": 0,
+          "forgetting_curve": 0.0,
+          "error_patterns": [
+            "correct"
+          ],
+          "forgetting_type": null,
+          "memory_strength": 0.9999999993
+        }
+      }
+    },
+    {
+      "id": "stu_20260416015914",
+      "name": "小明",
+      "grade": "初一",
+      "created_at": "2026-04-16T01:59:14.627778",
+      "word_memory": {
+        "necessary": {
+          "word": "necessary",
+          "meaning": "adj. 必要的",
+          "last_review": "2026-04-16T01:59:14.628561",
+          "review_count": 3,
+          "error_count": 2,
+          "forgetting_curve": 0.0,
+          "error_patterns": [
+            "correct",
+            "missing_or_extra_letter",
+            "missing_or_extra_letter"
+          ],
+          "forgetting_type": "拼写模式",
+          "memory_strength": 0.99999999972
+        },
+        "affect": {
+          "word": "affect",
+          "meaning": "v. 影响",
+          "last_review": "2026-04-16T01:59:14.628121",
+          "review_count": 1,
+          "error_count": 1,
+          "forgetting_curve": 0.0,
+          "error_patterns": [
+            "single_letter_error"
+          ],
+          "forgetting_type": "形近词混淆",
+          "memory_strength": 0.9999999995333333
+        },
+        "beautiful": {
+          "word": "beautiful",
+          "meaning": "adj. 美丽的",
+          "last_review": "2026-04-16T01:59:14.628461",
+          "review_count": 1,
+          "error_count": 0,
+          "forgetting_curve": 0.0,
+          "error_patterns": [
+            "correct"
+          ],
+          "forgetting_type": null,
+          "memory_strength": 0.9999999995333333
+        }
+      }
+    },
+    {
+      "id": "stu_20260416020135",
+      "name": "小明",
+      "grade": "初一",
+      "created_at": "2026-04-16T02:01:35.295755",
+      "word_memory": {
+        "necessary": {
+          "word": "necessary",
+          "meaning": "adj. 必要的",
+          "last_review": "2026-04-16T02:01:35.296626",
+          "review_count": 3,
+          "error_count": 2,
+          "forgetting_curve": 0.0,
+          "error_patterns": [
+            "correct",
+            "missing_or_extra_letter",
+            "missing_or_extra_letter"
+          ],
+          "forgetting_type": "拼写模式",
+          "memory_strength": 0.99999999986
+        },
+        "affect": {
+          "word": "affect",
+          "meaning": "v. 影响",
+          "last_review": "2026-04-16T02:01:35.296139",
+          "review_count": 1,
+          "error_count": 1,
+          "forgetting_curve": 0.0,
+          "error_patterns": [
+            "single_letter_error"
+          ],
+          "forgetting_type": "形近词混淆",
+          "memory_strength": 0.9999999997666666
+        },
+        "beautiful": {
+          "word": "beautiful",
+          "meaning": "adj. 美丽的",
+          "last_review": "2026-04-16T02:01:35.296509",
+          "review_count": 1,
+          "error_count": 0,
+          "forgetting_curve": 0.0,
+          "error_patterns": [
+            "correct"
+          ],
+          "forgetting_type": null,
+          "memory_strength": 0.9999999995333333
+        }
+      }
+    },
+    {
+      "id": "stu_20260416020254",
+      "name": "小明",
+      "grade": "初一",
+      "created_at": "2026-04-16T02:02:54.004631",
+      "word_memory": {
+        "necessary": {
+          "word": "necessary",
+          "meaning": "adj. 必要的",
+          "last_review": "2026-04-16T02:02:54.005774",
+          "review_count": 3,
+          "error_count": 2,
+          "forgetting_curve": 0.0,
+          "error_patterns": [
+            "correct",
+            "missing_or_extra_letter",
+            "missing_or_extra_letter"
+          ],
+          "forgetting_type": "拼写模式",
+          "memory_strength": 0.99999999972
+        },
+        "affect": {
+          "word": "affect",
+          "meaning": "v. 影响",
+          "last_review": "2026-04-16T02:02:54.005489",
+          "review_count": 1,
+          "error_count": 1,
+          "forgetting_curve": 0.0,
+          "error_patterns": [
+            "single_letter_error"
+          ],
+          "forgetting_type": "形近词混淆",
+          "memory_strength": 0.9999999995333333
+        },
+        "beautiful": {
+          "word": "beautiful",
+          "meaning": "adj. 美丽的",
+          "last_review": "2026-04-16T02:02:54.005634",
+          "review_count": 1,
+          "error_count": 0,
+          "forgetting_curve": 0.0,
+          "error_patterns": [
+            "correct"
+          ],
+          "forgetting_type": null,
+          "memory_strength": 0.9999999997666666
+        }
+      }
+    },
+    {
+      "id": "stu_20260416020338",
+      "name": "吴子牛",
+      "grade": "初一",
+      "created_at": "2026-04-16T02:03:38.339864",
+      "word_memory": {
+        "important": {
+          "word": "important",
+          "meaning": "adj. 重要的",
+          "last_review": "2026-04-16T02:31:22.694277",
+          "review_count": 2,
+          "error_count": 0,
+          "forgetting_curve": 0.0,
+          "error_patterns": [
+            "correct",
+            "correct"
+          ],
+          "forgetting_type": null,
+          "memory_strength": 0.7357603684
+        },
+        "beautiful": {
+          "word": "beautiful",
+          "meaning": "adj. 美丽的",
+          "last_review": "2026-04-16T02:29:13.108934",
+          "review_count": 5,
+          "error_count": 1,
+          "forgetting_curve": 0.0,
+          "error_patterns": [
+            "spelling_error",
+            "correct",
+            "correct",
+            "correct",
+            "correct"
+          ],
+          "forgetting_type": "未知原因",
+          "memory_strength": 0.8360473909
+        },
+        "quiet": {
+          "word": "quiet",
+          "meaning": "adj. 安静的",
+          "last_review": "2026-04-16T02:32:12.512273",
+          "review_count": 4,
+          "error_count": 1,
+          "forgetting_curve": 0.0,
+          "error_patterns": [
+            "correct",
+            "double_letter_error",
+            "correct",
+            "correct"
+          ],
+          "forgetting_type": "形近词混淆",
+          "memory_strength": 0.8296523475833333
+        },
+        "successful": {
+          "word": "successful",
+          "meaning": "adj. 成功的",
+          "last_review": "2026-04-16T02:51:53.046328",
+          "review_count": 5,
+          "error_count": 1,
+          "forgetting_curve": 0.0,
+          "error_patterns": [
+            "missing_or_extra_letter",
+            "correct",
+            "correct",
+            "correct",
+            "wrong_starting_letter"
+          ],
+          "forgetting_type": "未知原因",
+          "memory_strength": 0.9720411309
+        },
+        "accept": {
+          "word": "accept",
+          "meaning": "v. 接受",
+          "last_review": "2026-04-16T02:31:42.125565",
+          "review_count": 2,
+          "error_count": 0,
+          "forgetting_curve": 0.0,
+          "error_patterns": [
+            "correct",
+            "correct"
+          ],
+          "forgetting_type": null,
+          "memory_strength": 0.7391608600749999
+        },
+        "wonderful": {
+          "word": "wonderful",
+          "meaning": "adj. 精彩的",
+          "last_review": "2026-04-16T02:56:05.171004",
+          "review_count": 5,
+          "error_count": 1,
+          "forgetting_curve": 0.0,
+          "error_patterns": [
+            "wrong_starting_letter",
+            "correct",
+            "correct",
+            "correct",
+            "correct"
+          ],
+          "forgetting_type": "未知原因",
+          "memory_strength": 0.9972535970999999
+        },
+        "advice": {
+          "word": "advice",
+          "meaning": "n. 建议",
+          "last_review": "2026-04-16T02:56:28.292636",
+          "review_count": 10,
+          "error_count": 4,
+          "forgetting_curve": 0.0,
+          "error_patterns": [
+            "correct",
+            "spelling_error",
+            "spelling_error",
+            "missing_or_extra_letter",
+            "wrong_starting_letter",
+            "spelling_error",
+            "wrong_starting_letter",
+            "empty_answer",
+            "wrong_starting_letter",
+            "spelling_error"
+          ],
+          "forgetting_type": "缺乏联想",
+          "memory_strength": 0.999746696075
+        },
+        "knowledge": {
+          "word": "knowledge",
+          "meaning": "n. 知识",
+          "last_review": "2026-04-16T02:40:08.973559",
+          "review_count": 2,
+          "error_count": 0,
+          "forgetting_curve": 0.0,
+          "error_patterns": [
+            "correct",
+            "correct"
+          ],
+          "forgetting_type": null,
+          "memory_strength": 0.827859243975
+        },
+        "advise": {
+          "word": "advise",
+          "meaning": "v. 建议",
+          "last_review": "2026-04-16T02:32:03.507720",
+          "review_count": 7,
+          "error_count": 2,
+          "forgetting_curve": 0.0,
+          "error_patterns": [
+            "single_letter_error",
+            "correct",
+            "correct",
+            "correct",
+            "single_letter_error",
+            "correct",
+            "correct"
+          ],
+          "forgetting_type": "形近词混淆",
+          "memory_strength": 0.8857345452
+        },
+        "pronunciation": {
+          "word": "pronunciation",
+          "meaning": "n. 发音",
+          "last_review": "2026-04-16T02:32:20.921873",
+          "review_count": 14,
+          "error_count": 4,
+          "forgetting_curve": 0.0,
+          "error_patterns": [
+            "spelling_error",
+            "missing_or_extra_letter",
+            "missing_or_extra_letter",
+            "missing_or_extra_letter",
+            "correct",
+            "correct",
+            "correct",
+            "correct",
+            "correct",
+            "correct",
+            "correct",
+            "correct",
+            "correct",
+            "correct"
+          ],
+          "forgetting_type": "缺乏联想",
+          "memory_strength": 0.93648755008125
+        },
+        "quite": {
+          "word": "quite",
+          "meaning": "adv. 相当",
+          "last_review": "2026-04-16T02:56:38.020854",
+          "review_count": 16,
+          "error_count": 5,
+          "forgetting_curve": 0.0,
+          "error_patterns": [
+            "double_letter_error",
+            "wrong_starting_letter",
+            "wrong_starting_letter",
+            "correct",
+            "correct",
+            "correct",
+            "correct",
+            "correct",
+            "correct",
+            "correct",
+            "wrong_starting_letter",
+            "empty_answer",
+            "correct",
+            "correct",
+            "correct",
+            "correct"
+          ],
+          "forgetting_type": "缺乏联想",
+          "memory_strength": 0.9999999975888889
+        }
+      }
+    },
+    {
+      "id": "stu_20260416021025",
+      "name": "小明",
+      "grade": "初一",
+      "created_at": "2026-04-16T02:10:25.909178",
+      "word_memory": {
+        "necessary": {
+          "word": "necessary",
+          "meaning": "adj. 必要的",
+          "last_review": "2026-04-16T02:10:25.910616",
+          "review_count": 3,
+          "error_count": 2,
+          "forgetting_curve": 0.0,
+          "error_patterns": [
+            "correct",
+            "missing_or_extra_letter",
+            "missing_or_extra_letter"
+          ],
+          "forgetting_type": "拼写模式",
+          "memory_strength": 0.99999999986
+        },
+        "affect": {
+          "word": "affect",
+          "meaning": "v. 影响",
+          "last_review": "2026-04-16T02:10:25.910165",
+          "review_count": 1,
+          "error_count": 1,
+          "forgetting_curve": 0.0,
+          "error_patterns": [
+            "single_letter_error"
+          ],
+          "forgetting_type": "形近词混淆",
+          "memory_strength": 0.9999999995333333
+        },
+        "beautiful": {
+          "word": "beautiful",
+          "meaning": "adj. 美丽的",
+          "last_review": "2026-04-16T02:10:25.910386",
+          "review_count": 1,
+          "error_count": 0,
+          "forgetting_curve": 0.0,
+          "error_patterns": [
+            "correct"
+          ],
+          "forgetting_type": null,
+          "memory_strength": 0.9999999995333333
+        }
+      }
+    },
+    {
+      "id": "stu_20260416021345",
+      "name": "小明",
+      "grade": "初一",
+      "created_at": "2026-04-16T02:13:45.895788",
+      "word_memory": {
+        "necessary": {
+          "word": "necessary",
+          "meaning": "adj. 必要的",
+          "last_review": "2026-04-16T02:13:45.897635",
+          "review_count": 3,
+          "error_count": 2,
+          "forgetting_curve": 0.0,
+          "error_patterns": [
+            "correct",
+            "missing_or_extra_letter",
+            "missing_or_extra_letter"
+          ],
+          "forgetting_type": "拼写模式",
+          "memory_strength": 0.99999999916
+        },
+        "affect": {
+          "word": "affect",
+          "meaning": "v. 影响",
+          "last_review": "2026-04-16T02:13:45.896997",
+          "review_count": 1,
+          "error_count": 1,
+          "forgetting_curve": 0.0,
+          "error_patterns": [
+            "single_letter_error"
+          ],
+          "forgetting_type": "形近词混淆",
+          "memory_strength": 0.9999999995333333
+        },
+        "beautiful": {
+          "word": "beautiful",
+          "meaning": "adj. 美丽的",
+          "last_review": "2026-04-16T02:13:45.897280",
+          "review_count": 1,
+          "error_count": 0,
+          "forgetting_curve": 0.0,
+          "error_patterns": [
+            "correct"
+          ],
+          "forgetting_type": null,
+          "memory_strength": 0.9999999997666666
+        }
+      }
+    },
+    {
+      "id": "stu_20260416021403",
+      "name": "小明",
+      "grade": "初一",
+      "created_at": "2026-04-16T02:14:03.062273",
+      "word_memory": {
+        "necessary": {
+          "word": "necessary",
+          "meaning": "adj. 必要的",
+          "last_review": "2026-04-16T02:14:03.064061",
+          "review_count": 3,
+          "error_count": 2,
+          "forgetting_curve": 0.0,
+          "error_patterns": [
+            "correct",
+            "missing_or_extra_letter",
+            "missing_or_extra_letter"
+          ],
+          "forgetting_type": "拼写模式",
+          "memory_strength": 0.99999999972
+        },
+        "affect": {
+          "word": "affect",
+          "meaning": "v. 影响",
+          "last_review": "2026-04-16T02:14:03.063482",
+          "review_count": 1,
+          "error_count": 1,
+          "forgetting_curve": 0.0,
+          "error_patterns": [
+            "single_letter_error"
+          ],
+          "forgetting_type": "形近词混淆",
+          "memory_strength": 0.9999999995333333
+        },
+        "beautiful": {
+          "word": "beautiful",
+          "meaning": "adj. 美丽的",
+          "last_review": "2026-04-16T02:14:03.063778",
+          "review_count": 1,
+          "error_count": 0,
+          "forgetting_curve": 0.0,
+          "error_patterns": [
+            "correct"
+          ],
+          "forgetting_type": null,
+          "memory_strength": 0.9999999997666666
+        }
+      }
+    },
+    {
+      "id": "stu_20260416021422",
+      "name": "小明",
+      "grade": "初一",
+      "created_at": "2026-04-16T02:14:22.193529",
+      "word_memory": {
+        "necessary": {
+          "word": "necessary",
+          "meaning": "adj. 必要的",
+          "last_review": "2026-04-16T02:14:22.195769",
+          "review_count": 3,
+          "error_count": 2,
+          "forgetting_curve": 0.0,
+          "error_patterns": [
+            "correct",
+            "missing_or_extra_letter",
+            "missing_or_extra_letter"
+          ],
+          "forgetting_type": "拼写模式",
+          "memory_strength": 0.99999999986
+        },
+        "affect": {
+          "word": "affect",
+          "meaning": "v. 影响",
+          "last_review": "2026-04-16T02:14:22.195026",
+          "review_count": 1,
+          "error_count": 1,
+          "forgetting_curve": 0.0,
+          "error_patterns": [
+            "single_letter_error"
+          ],
+          "forgetting_type": "形近词混淆",
+          "memory_strength": 0.9999999995333333
+        },
+        "beautiful": {
+          "word": "beautiful",
+          "meaning": "adj. 美丽的",
+          "last_review": "2026-04-16T02:14:22.195410",
+          "review_count": 1,
+          "error_count": 0,
+          "forgetting_curve": 0.0,
+          "error_patterns": [
+            "correct"
+          ],
+          "forgetting_type": null,
+          "memory_strength": 0.9999999995333333
+        }
+      }
+    },
+    {
+      "id": "stu_20260416021608",
+      "name": "小明",
+      "grade": "初一",
+      "created_at": "2026-04-16T02:16:08.282104",
+      "word_memory": {
+        "necessary": {
+          "word": "necessary",
+          "meaning": "adj. 必要的",
+          "last_review": "2026-04-16T02:16:08.284217",
+          "review_count": 3,
+          "error_count": 2,
+          "forgetting_curve": 0.0,
+          "error_patterns": [
+            "correct",
+            "missing_or_extra_letter",
+            "missing_or_extra_letter"
+          ],
+          "forgetting_type": "拼写模式",
+          "memory_strength": 0.99999999986
+        },
+        "affect": {
+          "word": "affect",
+          "meaning": "v. 影响",
+          "last_review": "2026-04-16T02:16:08.283491",
+          "review_count": 1,
+          "error_count": 1,
+          "forgetting_curve": 0.0,
+          "error_patterns": [
+            "single_letter_error"
+          ],
+          "forgetting_type": "形近词混淆",
+          "memory_strength": 0.9999999995333333
+        },
+        "beautiful": {
+          "word": "beautiful",
+          "meaning": "adj. 美丽的",
+          "last_review": "2026-04-16T02:16:08.283855",
+          "review_count": 1,
+          "error_count": 0,
+          "forgetting_curve": 0.0,
+          "error_patterns": [
+            "correct"
+          ],
+          "forgetting_type": null,
+          "memory_strength": 0.9999999995333333
+        }
+      }
+    },
+    {
+      "id": "stu_20260416022405",
+      "name": "小明",
+      "grade": "初一",
+      "created_at": "2026-04-16T02:24:05.736715",
+      "word_memory": {
+        "necessary": {
+          "word": "necessary",
+          "meaning": "adj. 必要的",
+          "last_review": "2026-04-16T02:24:05.739112",
+          "review_count": 3,
+          "error_count": 2,
+          "forgetting_curve": 0.0,
+          "error_patterns": [
+            "correct",
+            "missing_or_extra_letter",
+            "missing_or_extra_letter"
+          ],
+          "forgetting_type": "拼写模式",
+          "memory_strength": 0.99999999986
+        },
+        "affect": {
+          "word": "affect",
+          "meaning": "v. 影响",
+          "last_review": "2026-04-16T02:24:05.738314",
+          "review_count": 1,
+          "error_count": 1,
+          "forgetting_curve": 0.0,
+          "error_patterns": [
+            "single_letter_error"
+          ],
+          "forgetting_type": "形近词混淆",
+          "memory_strength": 0.9999999995333333
+        },
+        "beautiful": {
+          "word": "beautiful",
+          "meaning": "adj. 美丽的",
+          "last_review": "2026-04-16T02:24:05.738720",
+          "review_count": 1,
+          "error_count": 0,
+          "forgetting_curve": 0.0,
+          "error_patterns": [
+            "correct"
+          ],
+          "forgetting_type": null,
+          "memory_strength": 0.9999999995333333
+        }
+      }
+    },
+    {
+      "id": "stu_20260416023701",
+      "name": "小明",
+      "grade": "初一",
+      "created_at": "2026-04-16T02:37:01.273085",
+      "word_memory": {
+        "necessary": {
+          "word": "necessary",
+          "meaning": "adj. 必要的",
+          "last_review": "2026-04-16T02:37:01.273573",
+          "review_count": 1,
+          "error_count": 0,
+          "forgetting_curve": 0.0,
+          "error_patterns": [
+            "correct"
+          ],
+          "forgetting_type": null,
+          "memory_strength": 0.9999999995333333
+        }
+      }
+    },
+    {
+      "id": "stu_20260416023715",
+      "name": "小明",
+      "grade": "初一",
+      "created_at": "2026-04-16T02:37:15.999363",
+      "word_memory": {
+        "necessary": {
+          "word": "necessary",
+          "meaning": "adj. 必要的",
+          "last_review": "2026-04-16T02:37:16.001565",
+          "review_count": 3,
+          "error_count": 2,
+          "forgetting_curve": 0.0,
+          "error_patterns": [
+            "correct",
+            "missing_or_extra_letter",
+            "missing_or_extra_letter"
+          ],
+          "forgetting_type": "拼写模式",
+          "memory_strength": 0.99999999986
+        },
+        "affect": {
+          "word": "affect",
+          "meaning": "v. 影响",
+          "last_review": "2026-04-16T02:37:16.000737",
+          "review_count": 1,
+          "error_count": 1,
+          "forgetting_curve": 0.0,
+          "error_patterns": [
+            "single_letter_error"
+          ],
+          "forgetting_type": "形近词混淆",
+          "memory_strength": 0.9999999995333333
+        },
+        "beautiful": {
+          "word": "beautiful",
+          "meaning": "adj. 美丽的",
+          "last_review": "2026-04-16T02:37:16.001157",
+          "review_count": 1,
+          "error_count": 0,
+          "forgetting_curve": 0.0,
+          "error_patterns": [
+            "correct"
+          ],
+          "forgetting_type": null,
+          "memory_strength": 0.9999999995333333
+        }
+      }
+    }
+  ]
+}

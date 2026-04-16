@@ -1,0 +1,11 @@
+{
+  "student": {
+    "id": "stu_20260416014459",
+    "name": "小明",
+    "grade": "初一",
+    "created_at": "2026-04-16T01:44:59.034101",
+    "total_questions": 0,
+    "correct_count": 0
+  },
+  "history": []
+}

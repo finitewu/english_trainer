@@ -1,0 +1,160 @@
+{
+  "exercises": [
+    {
+      "type": "形近词辨析：选择正确拼写",
+      "question": "下列哪个单词的拼写是正确的，表示“安静的”？",
+      "options": [
+        "A. quite",
+        "B. quiet",
+        "C. quitet",
+        "D. quight"
+      ],
+      "answer": "B",
+      "word": "quiet",
+      "explanation": "注意区分 quiet（安静的）和 quite（相当）。"
+    },
+    {
+      "type": "形近词辨析：选择正确拼写",
+      "question": "下列哪个单词的拼写是正确的，表示“接受”？",
+      "options": [
+        "A. except",
+        "B. acceppt",
+        "C. accept",
+        "D. exsept"
+      ],
+      "answer": "C",
+      "word": "accept",
+      "explanation": "注意区分 accept（接受）和 except（除了）。"
+    },
+    {
+      "type": "同音词选择：根据句子意思选词",
+      "question": "The weather is _____ today. We can go for a picnic.",
+      "options": [
+        "A. sun",
+        "B. son",
+        "C. sunny",
+        "D. shone"
+      ],
+      "answer": "C",
+      "word": "sun/son",
+      "explanation": "sun（太阳）和 son（儿子）发音相同，但这里需要形容词“晴朗的”。"
+    },
+    {
+      "type": "同音词选择：根据句子意思选词",
+      "question": "I need to _____ a letter to my friend.",
+      "options": [
+        "A. write",
+        "B. right",
+        "C. rite",
+        "D. weight"
+      ],
+      "answer": "A",
+      "word": "write/right",
+      "explanation": "write（写）和 right（正确的；右边）发音相同，根据句意选择。"
+    },
+    {
+      "type": "单词拼写：补全单词",
+      "question": "The opposite of 'begin' is e____.",
+      "options": [
+        "A. -nnd",
+        "B. -nfd",
+        "C. -nld",
+        "D. -nd"
+      ],
+      "answer": "D",
+      "word": "end",
+      "explanation": "根据提示“开始的反义词”，补全单词 end。"
+    },
+    {
+      "type": "单词拼写：补全单词",
+      "question": "To make a cake, you need to m____ the flour and eggs.",
+      "options": [
+        "A. -ix",
+        "B. -ex",
+        "C. -ax",
+        "D. -ox"
+      ],
+      "answer": "A",
+      "word": "mix",
+      "explanation": "根据句意“混合面粉和鸡蛋”，补全单词 mix。"
+    },
+    {
+      "type": "词缀派生：添加前缀/后缀",
+      "question": "在单词 'happy' 前加上表示“不”的前缀，构成反义词。",
+      "options": [
+        "A. imhappy",
+        "B. unhapy",
+        "C. unhappy",
+        "D. inhappy"
+      ],
+      "answer": "C",
+      "word": "happy",
+      "explanation": "happy 的反义词是 unhappy，前缀 un- 表示否定。"
+    },
+    {
+      "type": "词缀派生：添加前缀/后缀",
+      "question": "在动词 'act' 后加上表示“人”的后缀，构成表示“演员”的单词。",
+      "options": [
+        "A. acter",
+        "B. actor",
+        "C. actist",
+        "D. actment"
+      ],
+      "answer": "B",
+      "word": "act",
+      "explanation": "actor 表示“男演员”，后缀 -or 常表示从事某职业的人。"
+    },
+    {
+      "type": "一词多义：选择正确意思",
+      "question": "在句子 'I will book a ticket online.' 中，单词 'book' 是什么意思？",
+      "options": [
+        "A. 书",
+        "B. 预订",
+        "C. 登记",
+        "D. 阅读"
+      ],
+      "answer": "B",
+      "word": "book",
+      "explanation": "book 作名词是“书”，作动词是“预订”。"
+    },
+    {
+      "type": "一词多义：选择正确意思",
+      "question": "在句子 'The bat is flying in the dark.' 中，单词 'bat' 最可能是什么意思？",
+      "options": [
+        "A. 球棒",
+        "B. 蝙蝠",
+        "C. 击打",
+        "D. 眨眼"
+      ],
+      "answer": "B",
+      "word": "bat",
+      "explanation": "bat 可指“球棒”或“蝙蝠”，根据“在黑暗中飞行”判断。"
+    },
+    {
+      "type": "短语搭配：选择正确介词/短语",
+      "question": "Please turn _____ the TV. It's too loud.",
+      "options": [
+        "A. on",
+        "B. off",
+        "C. down",
+        "D. up"
+      ],
+      "answer": "C",
+      "word": "turn down",
+      "explanation": "turn down 调低（音量）；turn on 打开，turn off 关闭，turn up 调高。"
+    },
+    {
+      "type": "短语搭配：选择正确介词/短语",
+      "question": "She is good _____ playing the piano.",
+      "options": [
+        "A. at",
+        "B. in",
+        "C. on",
+        "D. with"
+      ],
+      "answer": "A",
+      "word": "good at",
+      "explanation": "be good at... 是固定搭配，表示“擅长做某事”。"
+    }
+  ]
+}

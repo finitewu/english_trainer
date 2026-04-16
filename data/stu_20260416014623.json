@@ -1,0 +1,177 @@
+{
+  "student": {
+    "id": "stu_20260416014623",
+    "name": "吴子牛",
+    "grade": "初一",
+    "created_at": "2026-04-16T01:46:23.540409",
+    "total_questions": 15,
+    "correct_count": 8
+  },
+  "history": [
+    {
+      "question_id": "gp1_001",
+      "knowledge_point": "一般现在时",
+      "student_answer": "A",
+      "correct_answer": "B",
+      "is_correct": false,
+      "timestamp": "2026-04-16T01:47:06.751927",
+      "s1_prediction": "uncertain",
+      "s2_verified": false,
+      "mc_confidence": 0.43
+    },
+    {
+      "question_id": "gp1_002",
+      "knowledge_point": "一般现在时",
+      "student_answer": "D",
+      "correct_answer": "A",
+      "is_correct": false,
+      "timestamp": "2026-04-16T01:47:57.956487",
+      "s1_prediction": "will_fail",
+      "s2_verified": false,
+      "mc_confidence": 0.25
+    },
+    {
+      "question_id": "gp1_002",
+      "knowledge_point": "一般现在时",
+      "student_answer": "A",
+      "correct_answer": "A",
+      "is_correct": true,
+      "timestamp": "2026-04-16T01:48:10.060242",
+      "s1_prediction": "will_fail",
+      "s2_verified": true,
+      "mc_confidence": 0.38499999999999995
+    },
+    {
+      "question_id": "gp2_001",
+      "knowledge_point": "一般过去时",
+      "student_answer": "A",
+      "correct_answer": "C",
+      "is_correct": false,
+      "timestamp": "2026-04-16T01:48:21.620191",
+      "s1_prediction": "uncertain",
+      "s2_verified": false,
+      "mc_confidence": 0.325
+    },
+    {
+      "question_id": "gp2_002",
+      "knowledge_point": "一般过去时",
+      "student_answer": "A",
+      "correct_answer": "A",
+      "is_correct": true,
+      "timestamp": "2026-04-16T01:51:15.409074",
+      "s1_prediction": "will_fail",
+      "s2_verified": false,
+      "mc_confidence": 0.25
+    },
+    {
+      "question_id": "gp3_001",
+      "knowledge_point": "现在完成时",
+      "student_answer": "A",
+      "correct_answer": "D",
+      "is_correct": false,
+      "timestamp": "2026-04-16T01:51:39.145974",
+      "s1_prediction": "uncertain",
+      "s2_verified": false,
+      "mc_confidence": 0.325
+    },
+    {
+      "question_id": "gp3_002",
+      "knowledge_point": "现在完成时",
+      "student_answer": "B",
+      "correct_answer": "B",
+      "is_correct": true,
+      "timestamp": "2026-04-16T01:52:04.109845",
+      "s1_prediction": "will_fail",
+      "s2_verified": false,
+      "mc_confidence": 0.25
+    },
+    {
+      "question_id": "gp4_001",
+      "knowledge_point": "过去完成时",
+      "student_answer": "A",
+      "correct_answer": "B",
+      "is_correct": false,
+      "timestamp": "2026-04-16T01:52:16.245486",
+      "s1_prediction": "uncertain",
+      "s2_verified": false,
+      "mc_confidence": 0.43
+    },
+    {
+      "question_id": "gp4_002",
+      "knowledge_point": "过去完成时",
+      "student_answer": "A",
+      "correct_answer": "C",
+      "is_correct": false,
+      "timestamp": "2026-04-16T01:52:36.477355",
+      "s1_prediction": "will_fail",
+      "s2_verified": false,
+      "mc_confidence": 0.25
+    },
+    {
+      "question_id": "gp4_002",
+      "knowledge_point": "过去完成时",
+      "student_answer": "C",
+      "correct_answer": "C",
+      "is_correct": true,
+      "timestamp": "2026-04-16T01:52:51.642144",
+      "s1_prediction": "will_fail",
+      "s2_verified": false,
+      "mc_confidence": 0.21
+    },
+    {
+      "question_id": "nc1_001",
+      "knowledge_point": "宾语从句",
+      "student_answer": "A",
+      "correct_answer": "A",
+      "is_correct": true,
+      "timestamp": "2026-04-16T01:53:07.141298",
+      "s1_prediction": "uncertain",
+      "s2_verified": false,
+      "mc_confidence": 0.43
+    },
+    {
+      "question_id": "nc2_001",
+      "knowledge_point": "定语从句",
+      "student_answer": "A",
+      "correct_answer": "C",
+      "is_correct": false,
+      "timestamp": "2026-04-16T01:53:19.212536",
+      "s1_prediction": "uncertain",
+      "s2_verified": false,
+      "mc_confidence": 0.325
+    },
+    {
+      "question_id": "nc2_002",
+      "knowledge_point": "定语从句",
+      "student_answer": "A",
+      "correct_answer": "A",
+      "is_correct": true,
+      "timestamp": "2026-04-16T01:53:25.283111",
+      "s1_prediction": "will_fail",
+      "s2_verified": false,
+      "mc_confidence": 0.25
+    },
+    {
+      "question_id": "cond1_001",
+      "knowledge_point": "条件句",
+      "student_answer": "B",
+      "correct_answer": "B",
+      "is_correct": true,
+      "timestamp": "2026-04-16T01:53:35.728387",
+      "s1_prediction": "uncertain",
+      "s2_verified": false,
+      "mc_confidence": 0.43
+    },
+    {
+      "question_id": "adv1_001",
+      "knowledge_point": "虚拟语气",
+      "student_answer": "C",
+      "correct_answer": "C",
+      "is_correct": true,
+      "timestamp": "2026-04-16T01:53:48.327308",
+      "s1_prediction": "uncertain",
+      "s2_verified": false,
+      "mc_confidence": 0.43
+    }
+  ]
+}

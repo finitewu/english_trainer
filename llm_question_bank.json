@@ -1,0 +1,720 @@
+{
+  "questions": {
+    "necessary": [
+      {
+        "word": "necessary",
+        "question_type": "填空题",
+        "question": {
+          "type": "填空题",
+          "prompt": "补全单词 (adj. 必要的)",
+          "question": "nece__ary",
+          "answer": "necessary",
+          "check_type": "exact",
+          "helper_text": "注意容易拼错的字母",
+          "difficulty": 0.7,
+          "focus": "spelling"
+        },
+        "difficulty": 0.7,
+        "usage_count": 1,
+        "correct_count": 0,
+        "created_at": "2026-04-16T02:48:05.171256"
+      },
+      {
+        "word": "necessary",
+        "question_type": "选择题",
+        "question": {
+          "type": "选择题",
+          "prompt": "选择正确的拼写 (adj. 必要的)",
+          "options": [
+            "necessary",
+            "necessery",
+            "necesary"
+          ],
+          "answer": "necessary",
+          "check_type": "choice",
+          "helper_text": "仔细看每个字母",
+          "difficulty": 0.6,
+          "focus": "spelling"
+        },
+        "difficulty": 0.6,
+        "usage_count": 1,
+        "correct_count": 0,
+        "created_at": "2026-04-16T02:48:05.171257"
+      },
+      {
+        "word": "necessary",
+        "question_type": "排序题",
+        "question": {
+          "type": "排序题",
+          "prompt": "将字母重新排序组成单词 (adj. 必要的)",
+          "letters": [
+            "c",
+            "s",
+            "a",
+            "y",
+            "s",
+            "e",
+            "e",
+            "n",
+            "r"
+          ],
+          "answer": "necessary",
+          "check_type": "exact",
+          "helper_text": "提示: 共9个字母",
+          "difficulty": 0.5,
+          "focus": "spelling"
+        },
+        "difficulty": 0.5,
+        "usage_count": 0,
+        "correct_count": 0,
+        "created_at": "2026-04-16T02:48:05.171258"
+      },
+      {
+        "word": "necessary",
+        "question_type": "填空题",
+        "question": {
+          "type": "填空题",
+          "prompt": "补全单词 (adj. 必要的)",
+          "question": "nece__ary",
+          "answer": "necessary",
+          "check_type": "exact",
+          "helper_text": "注意容易拼错的字母",
+          "difficulty": 0.7,
+          "focus": "spelling"
+        },
+        "difficulty": 0.7,
+        "usage_count": 0,
+        "correct_count": 0,
+        "created_at": "2026-04-16T02:53:41.912228"
+      },
+      {
+        "word": "necessary",
+        "question_type": "选择题",
+        "question": {
+          "type": "选择题",
+          "prompt": "选择正确的拼写 (adj. 必要的)",
+          "options": [
+            "necesary",
+            "necessary",
+            "necessery"
+          ],
+          "answer": "necessary",
+          "check_type": "choice",
+          "helper_text": "仔细看每个字母",
+          "difficulty": 0.6,
+          "focus": "spelling"
+        },
+        "difficulty": 0.6,
+        "usage_count": 0,
+        "correct_count": 0,
+        "created_at": "2026-04-16T02:53:41.912230"
+      },
+      {
+        "word": "necessary",
+        "question_type": "排序题",
+        "question": {
+          "type": "排序题",
+          "prompt": "将字母重新排序组成单词 (adj. 必要的)",
+          "letters": [
+            "y",
+            "s",
+            "e",
+            "a",
+            "c",
+            "e",
+            "n",
+            "r",
+            "s"
+          ],
+          "answer": "necessary",
+          "check_type": "exact",
+          "helper_text": "提示: 共9个字母",
+          "difficulty": 0.5,
+          "focus": "spelling"
+        },
+        "difficulty": 0.5,
+        "usage_count": 0,
+        "correct_count": 0,
+        "created_at": "2026-04-16T02:53:41.912231"
+      }
+    ],
+    "affect": [
+      {
+        "word": "affect",
+        "question_type": "选择题",
+        "question": {
+          "type": "选择题",
+          "prompt": "选择正确的单词填空",
+          "sentence": "The weather will _____ our plans. (影响)",
+          "options": [
+            "affect",
+            "effect",
+            "accept",
+            "except"
+          ],
+          "answer": "affect",
+          "check_type": "choice",
+          "helper_text": "affect: v. 影响 vs effect: n. 效果",
+          "difficulty": 0.7,
+          "focus": "similar_form"
+        },
+        "difficulty": 0.7,
+        "usage_count": 1,
+        "correct_count": 0,
+        "created_at": "2026-04-16T02:48:05.171448"
+      },
+      {
+        "word": "affect",
+        "question_type": "连线题",
+        "question": {
+          "type": "连线题",
+          "prompt": "将单词与正确意思连线",
+          "pairs": [
+            {
+              "word": "affect",
+              "meaning": "v. 影响"
+            },
+            {
+              "word": "effect",
+              "meaning": "n. 效果"
+            },
+            {
+              "word": "accept",
+              "meaning": "v. 接受"
+            },
+            {
+              "word": "except",
+              "meaning": "prep. 除了"
+            }
+          ],
+          "target_word": "affect",
+          "answer": "v. 影响",
+          "check_type": "matching",
+          "helper_text": "注意区分 affect 和 effect",
+          "difficulty": 0.6,
+          "focus": "similar_form"
+        },
+        "difficulty": 0.6,
+        "usage_count": 1,
+        "correct_count": 0,
+        "created_at": "2026-04-16T02:48:05.171449"
+      },
+      {
+        "word": "affect",
+        "question_type": "造句题",
+        "question": {
+          "type": "造句题",
+          "prompt": "用 'affect' (v. 影响) 和 'effect' (n. 效果) 各造一个句子",
+          "word": "affect",
+          "similar": "effect",
+          "check_type": "subjective",
+          "helper_text": "注意两个词的用法区别",
+          "difficulty": 0.8,
+          "focus": "similar_form"
+        },
+        "difficulty": 0.8,
+        "usage_count": 0,
+        "correct_count": 0,
+        "created_at": "2026-04-16T02:48:05.171450"
+      },
+      {
+        "word": "affect",
+        "question_type": "选择题",
+        "question": {
+          "type": "选择题",
+          "prompt": "选择正确的单词填空",
+          "sentence": "The weather will _____ our plans. (影响)",
+          "options": [
+            "affect",
+            "effect",
+            "accept",
+            "except"
+          ],
+          "answer": "affect",
+          "check_type": "choice",
+          "helper_text": "affect: v. 影响 vs effect: n. 效果",
+          "difficulty": 0.7,
+          "focus": "similar_form"
+        },
+        "difficulty": 0.7,
+        "usage_count": 0,
+        "correct_count": 0,
+        "created_at": "2026-04-16T02:53:41.912818"
+      },
+      {
+        "word": "affect",
+        "question_type": "连线题",
+        "question": {
+          "type": "连线题",
+          "prompt": "将单词与正确意思连线",
+          "pairs": [
+            {
+              "word": "affect",
+              "meaning": "v. 影响"
+            },
+            {
+              "word": "effect",
+              "meaning": "n. 效果"
+            },
+            {
+              "word": "accept",
+              "meaning": "v. 接受"
+            },
+            {
+              "word": "except",
+              "meaning": "prep. 除了"
+            }
+          ],
+          "target_word": "affect",
+          "answer": "v. 影响",
+          "check_type": "matching",
+          "helper_text": "注意区分 affect 和 effect",
+          "difficulty": 0.6,
+          "focus": "similar_form"
+        },
+        "difficulty": 0.6,
+        "usage_count": 0,
+        "correct_count": 0,
+        "created_at": "2026-04-16T02:53:41.912820"
+      },
+      {
+        "word": "affect",
+        "question_type": "造句题",
+        "question": {
+          "type": "造句题",
+          "prompt": "用 'affect' (v. 影响) 和 'effect' (n. 效果) 各造一个句子",
+          "word": "affect",
+          "similar": "effect",
+          "check_type": "subjective",
+          "helper_text": "注意两个词的用法区别",
+          "difficulty": 0.8,
+          "focus": "similar_form"
+        },
+        "difficulty": 0.8,
+        "usage_count": 0,
+        "correct_count": 0,
+        "created_at": "2026-04-16T02:53:41.912821"
+      }
+    ],
+    "beautiful": [
+      {
+        "word": "beautiful",
+        "question_type": "填空题",
+        "question": {
+          "type": "填空题",
+          "prompt": "补全单词 (adj. 美丽的)",
+          "question": "be_____ul",
+          "answer": "beautiful",
+          "check_type": "exact",
+          "helper_text": "注意容易拼错的字母",
+          "difficulty": 0.7,
+          "focus": "spelling"
+        },
+        "difficulty": 0.7,
+        "usage_count": 0,
+        "correct_count": 0,
+        "created_at": "2026-04-16T02:48:05.171605"
+      },
+      {
+        "word": "beautiful",
+        "question_type": "选择题",
+        "question": {
+          "type": "选择题",
+          "prompt": "选择正确的拼写 (adj. 美丽的)",
+          "options": [
+            "beeutiful",
+            "beautiful"
+          ],
+          "answer": "beautiful",
+          "check_type": "choice",
+          "helper_text": "仔细看每个字母",
+          "difficulty": 0.6,
+          "focus": "spelling"
+        },
+        "difficulty": 0.6,
+        "usage_count": 0,
+        "correct_count": 0,
+        "created_at": "2026-04-16T02:48:05.171606"
+      },
+      {
+        "word": "beautiful",
+        "question_type": "排序题",
+        "question": {
+          "type": "排序题",
+          "prompt": "将字母重新排序组成单词 (adj. 美丽的)",
+          "letters": [
+            "t",
+            "e",
+            "u",
+            "l",
+            "a",
+            "u",
+            "b",
+            "i",
+            "f"
+          ],
+          "answer": "beautiful",
+          "check_type": "exact",
+          "helper_text": "提示: 共9个字母",
+          "difficulty": 0.5,
+          "focus": "spelling"
+        },
+        "difficulty": 0.5,
+        "usage_count": 0,
+        "correct_count": 0,
+        "created_at": "2026-04-16T02:48:05.171607"
+      },
+      {
+        "word": "beautiful",
+        "question_type": "填空题",
+        "question": {
+          "type": "填空题",
+          "prompt": "补全单词 (adj. 美丽的)",
+          "question": "be_____ul",
+          "answer": "beautiful",
+          "check_type": "exact",
+          "helper_text": "注意容易拼错的字母",
+          "difficulty": 0.7,
+          "focus": "spelling"
+        },
+        "difficulty": 0.7,
+        "usage_count": 0,
+        "correct_count": 0,
+        "created_at": "2026-04-16T02:53:41.913255"
+      },
+      {
+        "word": "beautiful",
+        "question_type": "选择题",
+        "question": {
+          "type": "选择题",
+          "prompt": "选择正确的拼写 (adj. 美丽的)",
+          "options": [
+            "beeutiful",
+            "beautiful"
+          ],
+          "answer": "beautiful",
+          "check_type": "choice",
+          "helper_text": "仔细看每个字母",
+          "difficulty": 0.6,
+          "focus": "spelling"
+        },
+        "difficulty": 0.6,
+        "usage_count": 0,
+        "correct_count": 0,
+        "created_at": "2026-04-16T02:53:41.913256"
+      },
+      {
+        "word": "beautiful",
+        "question_type": "排序题",
+        "question": {
+          "type": "排序题",
+          "prompt": "将字母重新排序组成单词 (adj. 美丽的)",
+          "letters": [
+            "l",
+            "u",
+            "u",
+            "i",
+            "b",
+            "a",
+            "f",
+            "e",
+            "t"
+          ],
+          "answer": "beautiful",
+          "check_type": "exact",
+          "helper_text": "提示: 共9个字母",
+          "difficulty": 0.5,
+          "focus": "spelling"
+        },
+        "difficulty": 0.5,
+        "usage_count": 0,
+        "correct_count": 0,
+        "created_at": "2026-04-16T02:53:41.913258"
+      }
+    ],
+    "advice": [
+      {
+        "word": "advice",
+        "question_type": "选择题",
+        "question": {
+          "type": "选择题",
+          "prompt": "选择正确的英文单词",
+          "meaning": "n. 建议",
+          "options": [
+            "advice",
+            "wonderful",
+            "loose",
+            "effect"
+          ],
+          "answer": "advice",
+          "check_type": "choice",
+          "helper_text": "意思: n. 建议",
+          "difficulty": 0.5,
+          "focus": "general"
+        },
+        "difficulty": 0.5,
+        "usage_count": 2,
+        "correct_count": 2,
+        "created_at": "2026-04-16T02:50:29.082220"
+      },
+      {
+        "word": "advice",
+        "question_type": "拼写题",
+        "question": {
+          "type": "拼写题",
+          "prompt": "请拼写单词",
+          "hint": "中文意思: n. 建议",
+          "answer": "advice",
+          "check_type": "exact",
+          "helper_text": "",
+          "difficulty": 0.5,
+          "focus": "general"
+        },
+        "difficulty": 0.5,
+        "usage_count": 1,
+        "correct_count": 0,
+        "created_at": "2026-04-16T02:50:29.082192"
+      },
+      {
+        "word": "advice",
+        "question_type": "选择题",
+        "question": {
+          "type": "选择题",
+          "prompt": "选择正确的英文单词",
+          "meaning": "n. 建议",
+          "options": [
+            "occasion",
+            "quite",
+            "necessary",
+            "advice"
+          ],
+          "answer": "advice",
+          "check_type": "choice",
+          "helper_text": "意思: n. 建议",
+          "difficulty": 0.5,
+          "focus": "general"
+        },
+        "difficulty": 0.5,
+        "usage_count": 2,
+        "correct_count": 2,
+        "created_at": "2026-04-16T02:51:45.047455"
+      },
+      {
+        "word": "advice",
+        "question_type": "拼写题",
+        "question": {
+          "type": "拼写题",
+          "prompt": "请拼写单词",
+          "hint": "中文意思: n. 建议",
+          "answer": "advice",
+          "check_type": "exact",
+          "helper_text": "",
+          "difficulty": 0.5,
+          "focus": "general"
+        },
+        "difficulty": 0.5,
+        "usage_count": 2,
+        "correct_count": 0,
+        "created_at": "2026-04-16T02:51:45.047427"
+      }
+    ],
+    "advise": [
+      {
+        "word": "advise",
+        "question_type": "选择题",
+        "question": {
+          "type": "选择题",
+          "prompt": "选择正确的单词填空",
+          "sentence": "The weather will _____ our plans. (影响)",
+          "options": [
+            "advise",
+            "advice",
+            "accept",
+            "except"
+          ],
+          "answer": "advise",
+          "check_type": "choice",
+          "helper_text": "advise: v. 建议 vs advice: n. 建议",
+          "difficulty": 0.7,
+          "focus": "similar_form"
+        },
+        "difficulty": 0.7,
+        "usage_count": 0,
+        "correct_count": 0,
+        "created_at": "2026-04-16T02:50:29.083904"
+      },
+      {
+        "word": "advise",
+        "question_type": "连线题",
+        "question": {
+          "type": "连线题",
+          "prompt": "将单词与正确意思连线",
+          "pairs": [
+            {
+              "word": "advise",
+              "meaning": "v. 建议"
+            },
+            {
+              "word": "advice",
+              "meaning": "n. 建议"
+            },
+            {
+              "word": "accept",
+              "meaning": "v. 接受"
+            },
+            {
+              "word": "except",
+              "meaning": "prep. 除了"
+            }
+          ],
+          "target_word": "advise",
+          "answer": "v. 建议",
+          "check_type": "matching",
+          "helper_text": "注意区分 advise 和 advice",
+          "difficulty": 0.6,
+          "focus": "similar_form"
+        },
+        "difficulty": 0.6,
+        "usage_count": 0,
+        "correct_count": 0,
+        "created_at": "2026-04-16T02:50:29.083922"
+      },
+      {
+        "word": "advise",
+        "question_type": "造句题",
+        "question": {
+          "type": "造句题",
+          "prompt": "用 'advise' (v. 建议) 和 'advice' (n. 建议) 各造一个句子",
+          "word": "advise",
+          "similar": "advice",
+          "check_type": "subjective",
+          "helper_text": "注意两个词的用法区别",
+          "difficulty": 0.8,
+          "focus": "similar_form"
+        },
+        "difficulty": 0.8,
+        "usage_count": 0,
+        "correct_count": 0,
+        "created_at": "2026-04-16T02:50:29.083927"
+      }
+    ],
+    "pronunciation": [
+      {
+        "word": "pronunciation",
+        "question_type": "联想题",
+        "question": {
+          "type": "联想题",
+          "prompt": "用联想记忆法记住 'pronunciation'",
+          "word": "pronunciation",
+          "meaning": "n. 发音",
+          "hint": "想象一个场景帮助你记住 pronunciation",
+          "check_type": "subjective",
+          "helper_text": "pronunciation = n. 发音，创造一个画面",
+          "difficulty": 0.5,
+          "focus": "association"
+        },
+        "difficulty": 0.5,
+        "usage_count": 0,
+        "correct_count": 0,
+        "created_at": "2026-04-16T02:50:29.085158"
+      },
+      {
+        "word": "pronunciation",
+        "question_type": "联想题",
+        "question": {
+          "type": "联想题",
+          "prompt": "用联想记忆法记住 'pronunciation'",
+          "word": "pronunciation",
+          "meaning": "n. 发音",
+          "hint": "想象一个场景帮助你记住 pronunciation",
+          "check_type": "subjective",
+          "helper_text": "pronunciation = n. 发音，创造一个画面",
+          "difficulty": 0.5,
+          "focus": "association"
+        },
+        "difficulty": 0.5,
+        "usage_count": 0,
+        "correct_count": 0,
+        "created_at": "2026-04-16T02:51:45.049556"
+      },
+      {
+        "word": "pronunciation",
+        "question_type": "联想题",
+        "question": {
+          "type": "联想题",
+          "prompt": "用联想记忆法记住 'pronunciation'",
+          "word": "pronunciation",
+          "meaning": "n. 发音",
+          "hint": "想象一个场景帮助你记住 pronunciation",
+          "check_type": "subjective",
+          "helper_text": "pronunciation = n. 发音，创造一个画面",
+          "difficulty": 0.5,
+          "focus": "association"
+        },
+        "difficulty": 0.5,
+        "usage_count": 0,
+        "correct_count": 0,
+        "created_at": "2026-04-16T02:55:29.916640"
+      }
+    ],
+    "quite": [
+      {
+        "word": "quite",
+        "question_type": "联想题",
+        "question": {
+          "type": "联想题",
+          "prompt": "用联想记忆法记住 'quite'",
+          "word": "quite",
+          "meaning": "adv. 相当",
+          "hint": "想象一个场景帮助你记住 quite",
+          "check_type": "subjective",
+          "helper_text": "quite = adv. 相当，创造一个画面",
+          "difficulty": 0.5,
+          "focus": "association"
+        },
+        "difficulty": 0.5,
+        "usage_count": 2,
+        "correct_count": 4,
+        "created_at": "2026-04-16T02:50:29.086033"
+      },
+      {
+        "word": "quite",
+        "question_type": "联想题",
+        "question": {
+          "type": "联想题",
+          "prompt": "用联想记忆法记住 'quite'",
+          "word": "quite",
+          "meaning": "adv. 相当",
+          "hint": "想象一个场景帮助你记住 quite",
+          "check_type": "subjective",
+          "helper_text": "quite = adv. 相当，创造一个画面",
+          "difficulty": 0.5,
+          "focus": "association"
+        },
+        "difficulty": 0.5,
+        "usage_count": 2,
+        "correct_count": 0,
+        "created_at": "2026-04-16T02:51:45.050964"
+      },
+      {
+        "word": "quite",
+        "question_type": "联想题",
+        "question": {
+          "type": "联想题",
+          "prompt": "用联想记忆法记住 'quite'",
+          "word": "quite",
+          "meaning": "adv. 相当",
+          "hint": "想象一个场景帮助你记住 quite",
+          "check_type": "subjective",
+          "helper_text": "quite = adv. 相当，创造一个画面",
+          "difficulty": 0.5,
+          "focus": "association"
+        },
+        "difficulty": 0.5,
+        "usage_count": 2,
+        "correct_count": 0,
+        "created_at": "2026-04-16T02:52:34.691805"
+      }
+    ]
+  }
+}

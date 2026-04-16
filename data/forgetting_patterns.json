@@ -1,0 +1,106 @@
+{
+  "patterns": [
+    {
+      "name": "形近词混淆",
+      "examples": ["quiet", "quite", "quick"],
+      "reason": "单词拼写相似，视觉记忆模糊，缺乏细节对比意识。",
+      "tips": "编造短句区分：Keep quiet (安静) in the classroom. It's quite (相当) good. Be quick (快)!"
+    },
+    {
+      "name": "同音/近音词混淆",
+      "examples": ["their", "there", "they're"],
+      "reason": "发音相同或相近，但词义和拼写不同，依赖听觉记忆而忽略拼写差异。",
+      "tips": "关联词义记忆：their (他们的) 含"拥有"的i；there (那里) 含"地点"here；they're 是 they are 缩写。"
+    },
+    {
+      "name": "词性转换遗忘",
+      "examples": ["decide", "decision", "happy", "happiness"],
+      "reason": "只记忆基础词形，不熟悉常见词缀（-tion, -ness, -ful等）的规律性转换。",
+      "tips": "建立词族树：中心写词根（如 decide），分支写出不同词性形式，并造句练习。"
+    },
+    {
+      "name": "动词不规则变化不熟",
+      "examples": ["go-went-gone", "see-saw-seen", "begin-began-begun"],
+      "reason": "规则变化（-ed）形成思维定势，对特殊变化缺乏反复强化和归类记忆。",
+      "tips": "分组记忆：按变化模式分组（如 A-B-A型：begin-began-begun；A-B-C型：go-went-gone），制作闪卡定期复习。"
+    },
+    {
+      "name": "近义词使用不当",
+      "examples": ["say", "speak", "talk", "tell"],
+      "reason": "中文释义相近（如"说"），但英语中搭配、用法及语境有细微差别。",
+      "tips": "固定搭配记忆：say sth.；speak + 语言/大场合；talk to/with sb.；tell sb. sth./a story。"
+    },
+    {
+      "name": "一词多义掌握不全",
+      "examples": ["bank", "light", "watch"],
+      "reason": "课本常先学一个意思，后续遇到其他含义时未能及时关联扩展。",
+      "tips": "创建思维导图：中心词发散不同含义，并配对应图片或例句，建立形象联系。"
+    },
+    {
+      "name": "单词拼写漏字母或错序",
+      "examples": ["beautiful", "restaurant", "Wednesday"],
+      "reason": "长单词记忆依赖整体轮廓，对内部字母序列不敏感；部分字母不发音。",
+      "tips": "拆分音节拼读：beau-ti-ful；分段记忆：Wed-nes-day；编口诀："星期三，我饿呢？"（Wed-nes-day）。"
+    },
+    {
+      "name": "名词单复数变化错误",
+      "examples": ["child-children", "foot-feet", "potato-potatoes"],
+      "reason": "对不规则变化及以-o, -f结尾等特殊规则记忆不清，过度泛化加-s规则。",
+      "tips": "归类总结规则：以-o结尾有生命加-es（potatoes），无生命加-s（photos）；特殊变化编歌谣记忆。"
+    },
+    {
+      "name": "词根词缀意识薄弱",
+      "examples": ["unhappy", "dislike", "rewrite", "careful"],
+      "reason": "习惯将单词视为独立单位，不了解前缀（un-, dis-, re-）和后缀（-ful）对词义/词性的系统影响。",
+      "tips": "学习常见词缀家族：un-/dis-表否定，re-表"再"，-ful表形容词。拆解单词并联想。"
+    },
+    {
+      "name": "发音影响拼写",
+      "examples": ["interesting", "comfortable", "vegetable"],
+      "reason": "单词实际发音与拼写不完全对应（如音节省略、弱读），导致按音拼写出错。",
+      "tips": "慢速分音节清晰跟读，注意每个音节对应的字母组合：in-ter-est-ing；结合书写练习强化视觉记忆。"
+    },
+    {
+      "name": "可数与不可数名词混淆",
+      "examples": ["advice", "information", "furniture"],
+      "reason": "中文概念均可量化（如"一个建议"），迁移到英语时误加冠词a或变复数。",
+      "tips": "归类不可数名词常见类型：抽象概念（advice）、物质材料（water）、总称（furniture）。用短语记忆：a piece of advice。"
+    },
+    {
+      "name": "动词短语搭配生疏",
+      "examples": ["look after", "turn off", "give up"],
+      "reason": "短语意义并非单词简单相加（如 look after ≠ 向后看），需要整体记忆，学生常拆解理解。",
+      "tips": "将短语作为整体记忆单元，结合情景图像或动作表演记忆：look after a baby（照顾婴儿）。"
+    },
+    {
+      "name": "形容词/副词混用",
+      "examples": ["good/well", "slow/slowly", "real/really"],
+      "reason": "中文形容词可直接作状语（如"他跑得快"），导致英语中误用形容词修饰动词。",
+      "tips": "口诀：形修名，副修动/形/副。造句对比：He is a good (adj.) player. He plays well (adv.)."
+    },
+    {
+      "name": "介词搭配错误",
+      "examples": ["arrive in/at", "good at", "interested in"],
+      "reason": "介词含义抽象，中文表达常无需介词或使用不同介词，导致英语搭配依赖死记且易混淆。",
+      "tips": "图示法：用地图区分 in (大地点)/at (小地点)；编搭配表：be good at, be interested in。"
+    },
+    {
+      "name": "复合词理解分离",
+      "examples": ["blackboard", "homework", "something"],
+      "reason": "虽认识组成单词，但未将其视为固定整体，导致理解或书写时拆分不当。",
+      "tips": "强调复合词是"新词"，分析构成逻辑：black+board=黑板，但需整体记忆拼写和重音。"
+    },
+    {
+      "name": "单词中文释义依赖过重",
+      "examples": ["see", "look", "watch"],
+      "reason": "习惯用单一中文词对应英语单词，忽略英文单词的语境、用法和内涵差异。",
+      "tips": "使用英英释义或例句理解，建立"单词-图像/情景"直接联系，减少中文中介。"
+    },
+    {
+      "name": "派生词关联断裂",
+      "examples": ["invent", "invention", "inventor"],
+      "reason": "学习时未将同根词系统联系，导致每个单词孤立记忆，增加负担。",
+      "tips": "构建词汇网络：以动词 invent 为中心，辐射名词 invention (发明物)，名词 inventor (发明家)。"
+    }
+  ]
+}

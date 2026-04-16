@@ -1,0 +1,184 @@
+{
+  "vocabularies": [
+    {
+      "word": "necessary",
+      "meaning": "adj. 必要的，必需的",
+      "book": "初一上",
+      "unit": "Unit 1",
+      "hint": "ne-ces-sa-ry，注意中间是 ces 不是 cess",
+      "similar": ["necessity"],
+      "common_error": "neccessary"
+    },
+    {
+      "word": "beautiful",
+      "meaning": "adj. 美丽的",
+      "book": "初一上",
+      "unit": "Unit 1",
+      "hint": "beau-ti-ful，注意中间是 ti 不是 tif",
+      "similar": ["beauty"],
+      "common_error": "beautifull"
+    },
+    {
+      "word": "different",
+      "meaning": "adj. 不同的",
+      "book": "初一上",
+      "unit": "Unit 1",
+      "hint": "dif-fe-rent，注意双写 f",
+      "similar": ["difference"],
+      "common_error": "diferent"
+    },
+    {
+      "word": "important",
+      "meaning": "adj. 重要的",
+      "book": "初一上",
+      "unit": "Unit 1",
+      "hint": "im-por-tant，注意 por 的发音",
+      "similar": ["importance"],
+      "common_error": "importent"
+    },
+    {
+      "word": "affect",
+      "meaning": "v. 影响",
+      "book": "初一上",
+      "unit": "Unit 2",
+      "hint": "af-fect，动词，开头是 a",
+      "similar": ["effect"],
+      "common_error": "effect"
+    },
+    {
+      "word": "effect",
+      "meaning": "n. 影响，效果",
+      "book": "初一上",
+      "unit": "Unit 2",
+      "hint": "ef-fect，名词，开头是 e",
+      "similar": ["affect"],
+      "common_error": "affect"
+    },
+    {
+      "word": "accept",
+      "meaning": "v. 接受",
+      "book": "初一上",
+      "unit": "Unit 2",
+      "hint": "ac-cept，c 发 /k/ 音",
+      "similar": ["except"],
+      "common_error": "except"
+    },
+    {
+      "word": "except",
+      "meaning": "prep. 除了",
+      "book": "初一上",
+      "unit": "Unit 2",
+      "hint": "ex-cept，开头是 ex",
+      "similar": ["accept"],
+      "common_error": "accept"
+    },
+    {
+      "word": "experience",
+      "meaning": "n. 经验，经历",
+      "book": "初一上",
+      "unit": "Unit 3",
+      "hint": "ex-pe-ri-ence，注意 ri 的发音",
+      "similar": ["experiment"],
+      "common_error": "experiance"
+    },
+    {
+      "word": "environment",
+      "meaning": "n. 环境",
+      "book": "初一上",
+      "unit": "Unit 3",
+      "hint": "en-vi-ron-ment，注意 n 的位置",
+      "similar": ["environmental"],
+      "common_error": "enviroment"
+    },
+    {
+      "word": "government",
+      "meaning": "n. 政府",
+      "book": "初一上",
+      "unit": "Unit 3",
+      "hint": "gov-ern-ment，注意 ern",
+      "similar": ["governor"],
+      "common_error": "goverment"
+    },
+    {
+      "word": "pronunciation",
+      "meaning": "n. 发音",
+      "book": "初一上",
+      "unit": "Unit 4",
+      "hint": "pro-nun-ci-a-tion，注意 nun 不是 noun",
+      "similar": ["pronounce"],
+      "common_error": "pronounciation"
+    },
+    {
+      "word": "separate",
+      "meaning": "v./adj. 分开的，分离",
+      "book": "初一上",
+      "unit": "Unit 4",
+      "hint": "sep-a-rate，注意 sep 不是 sepe",
+      "similar": ["separation"],
+      "common_error": "seperate"
+    },
+    {
+      "word": "definitely",
+      "meaning": "adv. 肯定地，确实",
+      "book": "初一上",
+      "unit": "Unit 4",
+      "hint": "def-i-nite-ly，注意是 ite 不是 ate",
+      "similar": ["definite"],
+      "common_error": "definately"
+    },
+    {
+      "word": "occasion",
+      "meaning": "n. 场合，时机",
+      "book": "初一上",
+      "unit": "Unit 5",
+      "hint": "oc-ca-sion，注意双写 c",
+      "similar": ["occasional"],
+      "common_error": "occassion"
+    },
+    {
+      "word": "successful",
+      "meaning": "adj. 成功的",
+      "book": "初一上",
+      "unit": "Unit 5",
+      "hint": "suc-cess-ful，注意双写 c 和 s",
+      "similar": ["success"],
+      "common_error": "successfull"
+    },
+    {
+      "word": "necessary",
+      "meaning": "adj. 必要的",
+      "book": "初一上",
+      "unit": "Unit 5",
+      "hint": "ne-ces-sa-ry，注意一个 c 两个 s",
+      "similar": ["necessity"],
+      "common_error": "neccessary"
+    },
+    {
+      "word": "believe",
+      "meaning": "v. 相信",
+      "book": "初一上",
+      "unit": "Unit 6",
+      "hint": "be-lieve，i 在 e 前面",
+      "similar": ["belief"],
+      "common_error": "beleive"
+    },
+    {
+      "word": "receive",
+      "meaning": "v. 收到",
+      "book": "初一上",
+      "unit": "Unit 6",
+      "hint": "re-ceive，e 在 i 前面",
+      "similar": ["receipt"],
+      "common_error": "recieve"
+    },
+    {
+      "word": "weird",
+      "meaning": "adj. 奇怪的",
+      "book": "初一上",
+      "unit": "Unit 6",
+      "hint": "we-ird，e 在 i 前面（特殊规则）",
+      "similar": ["strange"],
+      "common_error": "wierd"
+    }
+  ]
+}
